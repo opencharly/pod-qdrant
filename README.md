@@ -49,7 +49,7 @@ candy's baked checks cover the service, `/readyz`, and the admin-key boundary.
   loading `box/`).
 - `box/qdrant/charly.yml` — the `qdrant` box entity (base, composed candies,
   build-context checks).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
